@@ -1,0 +1,11 @@
+candidate 10 640 72.07 µs 
+mul $0,$0
+min $0,$0
+min $0,$0
+min $0,$0
+add $7,$0
+neq $7,4
+mov $26,$7
+equ $26,0
+add $7,$26
+div $0,$7

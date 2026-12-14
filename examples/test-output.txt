@@ -1,0 +1,18 @@
+Python 3.12.14
+{"source": "synthetic index stress test", "prefix": 8, "min_holdout": 12, "max_terms": 64, "index_sha256": "8f6205c64a7e9bf3295690bb7a635a15398f9c249cf3cf78f7b5a5715a325ecf", "totals": {"total": 35000, "indexed": 35000, "missing_offset": 0, "known": 0}}
+PASS real OEIS index 313,171, prime sequence offset=1
+{"source": "independently computed square numbers; upstream reference withheld", "fixture": true, "prefix": 8, "min_holdout": 12, "max_terms": 64, "index_sha256": "235ef5f01e3782de31c318d80c4f9b02b7a2402210ed9c9a7b93e17cbe15b8cf", "totals": {"total": 1, "indexed": 1, "missing_offset": 0, "known": 0}}
+PASS controlled CPU discovery and native replay [('absent_from_snapshot', 10, 640)]
+A000225 reverified_known legacy_terms_verified=True
+A001477 reverified_known legacy_terms_verified=True
+A000326 reverified_known legacy_terms_verified=True
+PASS generator: 306/500 balanced loop programs, including executable loops
+搜索已启动。报告位置为 <测试目录>/state/atlas.html
+PASS clean stop & forced kill recovery 672 → 701 (17 CPU + 12 GPU-requested)
+GPU unavailable; CPU fallback (libcuda.so.1: cannot open shared object file: No such file or directory)
+checkpoint=701
+PASS differential host/native: 4314 programs × 8 inputs; safe=4151 fallback=163; host_filter_s=0.045
+BENCH same 242 candidates: 11 true finite matches; peak verification batch=5; max submitted=48
+v1 subprocess: 1.136 s, 213.1 candidates/s
+v2 persistent CPU: 0.026 s, 9270.6 candidates/s
+PASS all requested local tests

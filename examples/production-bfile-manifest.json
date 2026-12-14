@@ -1,0 +1,19 @@
+{
+  "source": "OEIS official data git 1adc65f9f1fda16f4c380b63a2d49e283518ee11",
+  "oeis_revision": "1adc65f9f1fda16f4c380b63a2d49e283518ee11",
+  "oeis_url": "https://github.com/oeis/oeisdata.git",
+  "program_revision": "f1b383b2344ab03ae8f79f41289360a6bd4394bd",
+  "program_url": "https://github.com/loda-lang/loda-programs.git",
+  "oeis_license": "CC BY-SA 4.0",
+  "program_license": "Apache-2.0",
+  "prefix": 8,
+  "min_holdout": 12,
+  "max_terms": 64,
+  "index_sha256": "70732710f96d03b5140614fc677ee9c1965c1ef096bd94bb8522832a850eff47",
+  "totals": {
+    "total": 402100,
+    "indexed": 313171,
+    "missing_offset": 0,
+    "known": 156240
+  }
+}

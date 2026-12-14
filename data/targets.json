@@ -1,0 +1,49 @@
+[
+  {
+    "id": "A000045",
+    "name": "斐波那契数",
+    "offset": 0,
+    "oracle": "fibonacci",
+    "reference": "A000045.asm"
+  },
+  {
+    "id": "A000079",
+    "name": "2 的幂",
+    "offset": 0,
+    "oracle": "powers2",
+    "reference": "A000079.asm"
+  },
+  {
+    "id": "A000217",
+    "name": "三角数",
+    "offset": 0,
+    "oracle": "triangular",
+    "reference": "A000217.asm"
+  },
+  {
+    "id": "A000290",
+    "name": "平方数",
+    "offset": 0,
+    "oracle": "squares",
+    "reference": "A000290.asm"
+  },
+  {
+    "id": "A000225",
+    "name": "2 的幂减一",
+    "offset": 0,
+    "oracle": "mersenne"
+  },
+  {
+    "id": "A000326",
+    "name": "五边形数",
+    "offset": 0,
+    "oracle": "pentagonal"
+  },
+  {
+    "id": "A001477",
+    "name": "非负整数",
+    "offset": 0,
+    "oracle": "identity",
+    "reference": "A001477.asm"
+  }
+]

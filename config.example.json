@@ -1,0 +1,22 @@
+{
+  "workers": 2,
+  "batch": 48,
+  "pause_seconds": 0.2,
+  "timeout_seconds": 2,
+  "max_steps": 50000,
+  "max_cells": 512,
+  "max_address_mib": 512,
+  "seed": 20261129,
+  "dedup_limit": 150000,
+  "audit_per_batch": 4,
+  "prefix": 8,
+  "min_holdout": 12,
+  "max_terms": 64,
+  "snapshot": "snapshot",
+  "state_dir": "run",
+  "backend": "cpu",
+  "gpu_batch": 512,
+  "gpu_max_mib": 16,
+  "gpu_duty": 0.2,
+  "validation_online": false
+}

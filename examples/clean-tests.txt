@@ -1,0 +1,25 @@
+Platform: x86_64 Linux 6.18.57 Python 3.12.14
+PASS: upstream refs, offset b-file, false prefix match, runtime errors, step/cell limits, external-call rejection, wall timeout
+PASS: discoveries and improvements [('A000290', 2, 128), ('A000225', 4, 256), ('A000290', 1, 64), ('A000217', 5, 320)]
+A000290 96a542ea6e514e9a4867faa6e31dbf46fbdb8098e6491173b91e2ea356c10021 | 独立 Python 公式或递推 squares
+
+reference: instructions=3 steps=192 median_us_per_suite=47.54
+pow $0,2
+add $0,0
+mov $1,$0
+
+previous: instructions=2 steps=128 median_us_per_suite=44.62
+pow $0,2
+add $0,0
+
+candidate: instructions=1 steps=64 median_us_per_suite=38.39
+pow $0,2
+搜索已启动。报告位置为 <测试临时目录>/state/report.md
+等待当前批次完成并保存断点。
+搜索已停止。
+PASS: background start, duplicate start, clean stop and resume (background checkpoint 3048)
+BENCH: 96 candidates; 8 prefix terms; 100 repeats per process; 6 paired trials
+mode   terms/pass   steps/pass   median_eval_ms   median_total_ms
+full          768         4736            67.93            816.80
+early         109          627            10.01            756.72
+PASS: all tests

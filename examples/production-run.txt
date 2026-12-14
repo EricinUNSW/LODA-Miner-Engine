@@ -1,0 +1,5 @@
+checkpoint=14400
+backend=cpu checkpoint=14400
+{'tickets': 14400, 'audited': 1200, 'audit_ms': 4996, 'generate_ms': 2053, 'loops_generated': 8047, 'duplicate': 1000, 'unique': 13400, 'gpu_ms': 0, 'prefix_error': 3378, 'cpu_prefix_ms': 14557, 'prefix_hits': 33774, 'index_ms': 3028, 'verify_ms': 12899, 'holdout_mismatch': 32180, 'finite_matches': 1520, 'uninformative_holdout': 173, 'routine_or_no_improvement': 517, 'routine_or_rediscovery': 545, 'store_ms': 38, 'active_ms': 37812, 'worker_restarts': 1, 'holdout_resource': 24, 'holdout_error': 49, 'reference_pending': 284, 'prefix_resource': 185, 'holdout_timeout': 1, 'proven_cost_floor': 1}
+<状态目录>/atlas.html
+audited=8 audit_cursor=A001964

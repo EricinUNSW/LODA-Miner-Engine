@@ -1,0 +1,14 @@
+A001477 bf0ff45929fc8a7edd82495dfe12141a44e337dbe8c0a83ffdeadc82b61791e1 | 独立 Python 公式或递推 identity
+
+reference: instructions=1 steps=64 median_us_per_suite=31.16
+; A001477 from loda-lang/loda-programs
+
+mov $1,$0
+
+previous: instructions=1 steps=64 median_us_per_suite=30.91
+; A001477 from loda-lang/loda-programs
+
+mov $1,$0
+
+candidate: instructions=0 steps=0 median_us_per_suite=30.84
+; Identity: output cell keeps the input

@@ -1,0 +1,1 @@
+PASS: SIGKILL recovery, SQLite integrity ok, checkpoint 36 -> 60

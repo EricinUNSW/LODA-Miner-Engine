@@ -1,0 +1,13 @@
+/run/
+/snapshot/
+/bin/
+/.cuda/
+/.validation-backups/
+/config.json
+/vendor/src/loda
+/vendor/loda
+*.o
+*.sqlite*
+*.bak
+.env
+__pycache__/
